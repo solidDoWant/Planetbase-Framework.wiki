@@ -15,3 +15,4 @@ To get in contact with me, [create an issue](https://github.com/solidDoWant/Plan
 * solidDoWant - creator of the framework (me). All code, unless otherwise noted, was written by me.
 * XandrMoro - Helped me consistently over the last couple of years. Provided great feedback and lots of help when I've gotten stuck. Without him, I wouldn't have gotten this project even to it's current state.
 * Various - Some code, as noted, has been written or strongly based off of other people's code. Most notable is the object loader, which was mostly written by AARO4130 (https://www.assetstore.unity3d.com/en/#!/content/49547)
+* Discord (Game Dev League) - Thanks to everybody in general, great community for both Unity and C# info. Special thanks to @Eszett, @CruS, @Daedalus, @Josfe, @Aphelion, and @pantsman523 for who's answers directly impacted my development. 
