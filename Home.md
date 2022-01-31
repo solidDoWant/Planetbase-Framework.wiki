@@ -9,7 +9,7 @@
  https://github.com/solidDoWant/Planetbase-XMLModloaderMod
 
 ## Contact info
-To get in contact with me, [create an issue](https://github.com/solidDoWant/Planetbase-Framework/issues), [add me on Steam](http://steamcommunity.com/id/TheiInTEAM/), [or message me on Discord](https://discord.gg/qufsVms). I will be most responsive to Steam messages (as I get notifications as soon as they're sent).
+To get in contact with me, [create an issue](https://github.com/solidDoWant/Planetbase-Framework/issues), [add me on Steam](http://steamcommunity.com/id/TheiInTEAM/), [or message me on Discord](https://discord.gg/EW47zVn). I will be most responsive to Steam messages (as I get notifications as soon as they're sent).
 
 ## Credits
 * solidDoWant - creator of the framework (me). All code, unless otherwise noted, was written by me.
